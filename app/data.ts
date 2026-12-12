@@ -271,6 +271,7 @@ export type Category =
   | "Anime"
   | "Minecraft"
   | "EU Flags"
+  | "Flowers"
   // | "Chilis" // unused for now
   | "Math"
   | "Apps"
@@ -298,7 +299,22 @@ export interface FloorData {
   hasPlayed: boolean;
   isStillInTheGame: boolean;
 }
-
+const FlowersCategory: CategoryMetadata = {
+  name: "Flowers",
+  folder: "flowers",
+  examples: [
+    {
+      name: "Dahlia",
+      image: "dahlia.png",
+      alternatives: [],
+    },
+    {
+      name: "Sunflower",
+      image: "sunflower.png",
+      alternatives: [],
+    },
+  ],
+};
 const EuropeanFlagsCategory: CategoryMetadata = {
   name: "European Flags",
   folder: "european-flags",
@@ -10446,6 +10462,7 @@ export const CATEGORY_METADATA: Record<Category, CategoryMetadata> = {
   "Famous people who died before turning 30":
     FamousPeopleWhoDiedBeforeTurning30Category,
   "Fast food chains": FastFoodChainsCategory,
+  "Flowers": FlowersCategory,
   Fridge: FridgeCategory,
   Garage: GarageCategory,
   "Harry Potter characters": HarryPotterCharactersCategory,
